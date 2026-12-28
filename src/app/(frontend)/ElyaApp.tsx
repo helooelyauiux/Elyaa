@@ -306,7 +306,7 @@ export default function ElyaApp({ initialData, userName }: { initialData: ElyaIn
 
         {active === "Home" ? <>
         <section className="welcome">
-          <p className="kicker">Your day, at a glance</p>
+          <p className="kicker">My day, at a glance</p>
           <h1>Good {partOfDay}, <em>Elya!</em></h1>
           <p>What do you have in mind this {partOfDay}?</p>
           <span className="hand-note">hey, elya! <i>↷</i></span>
