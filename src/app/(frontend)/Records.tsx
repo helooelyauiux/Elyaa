@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, useTransition } from "react";
-import { deleteRecordAction, saveRecordAction, type RecordKind, type RecordValues } from "./records";
+import { deleteRecordAction, saveRecordAction, type RecordKind, type RecordValues } from "./record-actions";
 import type { ElyaEntry, ElyaEvent, ElyaTransaction } from "./ElyaApp";
 
 const TZ = "Asia/Manila";
