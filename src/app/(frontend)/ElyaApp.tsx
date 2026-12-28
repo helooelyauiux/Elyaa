@@ -354,7 +354,15 @@ export default function ElyaApp({ initialData, userName }: { initialData: ElyaIn
           <article className="widget note-widget">
             <Image width={180} height={180} src="/elya-assets/whale.png" alt="" />
             <p className="kicker">A note for you</p>
-            <blockquote>“Your pace is still a good pace.”</blockquote>
+            <blockquote>“{[
+              "Your pace is still a good pace.",
+              "Small steps still count.",
+              "Rest is part of the work.",
+              "You don’t have to do it all today.",
+              "Be as gentle with yourself as with a friend.",
+              "Showing up is enough.",
+              "Something good can start small.",
+            ][Math.floor(Date.parse(dayOf()) / 86400000) % 7]}”</blockquote>
             <span className="script">keep going, gently</span>
           </article>
         </section>
