@@ -286,11 +286,11 @@ export default function ElyaApp({ initialData, userName }: { initialData: ElyaIn
         </div>
         <div className="context-copy">
           <p className="kicker">{active}</p>
-          <p>Your everyday things, kept together in one soft little corner.</p>
+          <p>A little space for everything in my day.</p>
         </div>
         <div className="stats">
           <span>Entries <b>{entries.length}</b></span>
-          <span>Tasks left <b>{tasks.filter((task) => !task.done).length}</b></span>
+          <span>Tasks<b>{tasks.filter((task) => !task.done).length}</b></span>
           <span>Day streak <b>{streak(entries)}</b></span>
         </div>
         <div className="mini-profile">
@@ -309,7 +309,7 @@ export default function ElyaApp({ initialData, userName }: { initialData: ElyaIn
           <p className="kicker">Your day, at a glance</p>
           <h1>Good {partOfDay}, <em>Elya!</em></h1>
           <p>What do you have in mind this {partOfDay}?</p>
-          <span className="hand-note">hey, sunshine! <i>↷</i></span>
+          <span className="hand-note">hey, elya! <i>↷</i></span>
           <Image width={180} height={180} src="/elya-assets/sun.png" alt="" />
         </section>
 
@@ -456,7 +456,7 @@ export default function ElyaApp({ initialData, userName }: { initialData: ElyaIn
         </section>}
         </>}
 
-        <footer className="site-footer"><b>Elya</b><span>A small corner of the internet, just for you.</span><span>Made with a little hope.</span></footer>
+        <footer className="site-footer"><b>Elya</b><span>My small corner</span><span>Made by elya @2026</span></footer>
       </main>
     </div>
 
